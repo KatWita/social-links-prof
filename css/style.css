@@ -1,0 +1,86 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 14px;
+}
+
+body,
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+body {
+  padding: 0 1.571rem;
+  min-height: 100svh;
+  background-color: hsl(0, 0%, 8%);
+  color: hsl(0, 0%, 100%);
+  font-family: "Inter", sans-serif;
+}
+
+.card {
+  align-items: center;
+  padding: 1.8em 1.7em 1.5em;
+  margin: 0 auto;
+  max-width: 326px;
+  border-radius: 12px;
+  background-color: hsl(0, 0%, 12%);
+}
+.card__img {
+  display: block;
+  width: 88px;
+  border-radius: 50%;
+}
+.card__name {
+  margin: 1.1em 0 0.4em;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.card__location {
+  color: hsl(75, 94%, 57%);
+  font-size: 1rem;
+  font-weight: bold;
+}
+.card__text {
+  margin: 2em 0 1.8em;
+}
+.card__btns {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1em;
+  width: 100%;
+}
+.card__btn {
+  border: none;
+  padding: 0.9em 0;
+  border-radius: 8px;
+  background-color: hsl(0, 0%, 20%);
+  color: hsl(0, 0%, 100%);
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+@media (width >= 40rem) {
+  .card {
+    padding: 3.2em 2.8em 3em;
+    max-width: 386px;
+  }
+}
+@media (width >= 64rem) {
+  .card__btn {
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  .card__btn:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 20%);
+  }
+}/*# sourceMappingURL=style.css.map */
